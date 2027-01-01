@@ -29,7 +29,7 @@ CONFIG_BOT_TOKEN = "9135706327:AAEM69x2K4lmBz9cjBjHbIAwMiidSQWk1Ys"
 CONFIG_ZENEX_API_KEY = "ZNX_PJVG9XBZ6NBSLIAIK884NZ4I"
 CONFIG_ZENEX_BASE_URL = "https://api.zenexnetwork.com"
 CONFIG_ADMIN_ID = 8629242881
-CONFIG_OTP_GROUP_ID = -1006046855548
+CONFIG_OTP_GROUP_ID = -5263190895
 
 # Premium copy button (PTB 21+)
 try:
@@ -61,7 +61,7 @@ BOT_USERNAME = None  # set at runtime via post_init
 ADMIN_ID = int(os.getenv("ADMIN_ID", str(CONFIG_ADMIN_ID or "8629242881")))
 ADMINS = [ADMIN_ID]
 
-OTP_GROUP_ID = int(os.getenv("OTP_GROUP_ID", str(CONFIG_OTP_GROUP_ID or "-1006046855548")))
+OTP_GROUP_ID = int(os.getenv("OTP_GROUP_ID", str(CONFIG_OTP_GROUP_ID or "-5263190895")))
 
 # ==================== PREMIUM EMOJI MAPPING ====================
 
